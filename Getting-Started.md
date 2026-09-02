@@ -4,13 +4,14 @@ Minecraft Bedrock **26.40 or newer**. Cheats, commands, and experimental gamepla
 
 ## Install
 
-1. Download [`Andys_Portable_Campsite_1.3.1.mcaddon`](https://github.com/CharlesJGantt/Andys-Portable-Campsite).
+1. Download [`Andys_Portable_Campsite_1.5.0.mcaddon`](https://github.com/CharlesJGantt/Andys-Portable-Campsite).
 2. Open it with Minecraft Bedrock.
-3. Wait for Minecraft to confirm that both included packs imported successfully.
+3. Wait for Minecraft to confirm that the included packs imported successfully. The download carries three: the Behavior Pack, the Resource Pack, and the optional Comforting Campfires Bridge.
 4. Create a world, or edit the world where you want to use the add-on.
 5. Activate **Andy's Portable Campsite** under Behavior Packs.
 6. Confirm **Andy's Portable Campsite Resources** is active under Resource Packs.
-7. Both packs must show the same version **1.3.1**.
+7. Both packs must show the same version **1.5.0**.
+8. Optional: activate **Andy’s Portable Campsite - Comforting Campfires Bridge** only if Andy’s Comforting Campfires is installed. It adds the hearth crafting recipes and nothing else, and Minecraft will not activate it without Comforting Campfires present.
 
 Back up the world before installing or updating.
 

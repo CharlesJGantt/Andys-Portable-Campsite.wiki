@@ -16,7 +16,7 @@ All six wool blocks must be the same color. Their color becomes the tent canvas.
 The recipe consumes:
 
 - 6 matching wool blocks
-- 1 bed
+- 1 vanilla Bed
 - 1 lantern
 - 1 campfire
 
@@ -24,10 +24,9 @@ The recipe consumes:
 
 The kit is linked to the player who crafted it. It stores:
 
-- **Wool color** — tent canvas, and the colored bed halves placed in 1.3.1
-- **Bed** — the bed used in the recipe
+- **Wool color** — tent canvas and the deployed bed color
 - **Lantern** — entrance posts and the hanging interior light
-- **Campfire** — the pack-up campfire in front of the tent
+- **Campfire** — the campfire or optional Comfort hearth in front of the tent
 
 Kit lore lists the owner and those materials. Example: green canvas, white bed, soul lantern, regular campfire.
 
@@ -35,20 +34,30 @@ Kit lore lists the owner and those materials. Example: green canvas, white bed, 
 
 **Wool / tent canvas (16 colors):** white, orange, magenta, light blue, yellow, lime, pink, gray, light gray, cyan, purple, blue, brown, green, red, black.
 
-**Beds:** any of the 16 vanilla colored beds.
+**Beds:** any vanilla Bed. The deployed bed always matches the six matching wool blocks used for the tent canvas.
 
 **Lanterns:**
 
 - Lantern — warm lantern light
 - Soul Lantern — soul-flame light
-- Copper Lantern — the copper lantern introduced in Bedrock 26.40
+- Copper Lantern — any oxidation stage: Copper, Exposed, Weathered, or Oxidized
+- Waxed Copper Lantern — any of the same four stages in waxed form
 
 **Campfires:**
 
 - Campfire — regular fire
 - Soul Campfire — soul fire
 
+With Andy's Comforting Campfires 0.1.10 or newer active, plus the optional Comforting Campfires Bridge pack that ships inside this add-on:
+
+- Comforting Campfire or Comforting Soul Campfire — base Comfort hearth
+- Hearthfire or Hearthfire Soul Campfire — upgraded Comfort hearth
+
+Community Comfort hearths are intentionally not portable-kit ingredients.
+
 Copper lanterns require Minecraft Bedrock 26.40 or newer, which this add-on already requires.
+
+The camp is pitched with the exact lantern you paid, and unwaxed copper keeps weathering while the camp stands. Packing up remembers the stage each of the three lanterns reached, so redeploying keeps the patina instead of resetting it. Waxed lanterns do not weather. Before 1.5.0 only Lantern, Soul Lantern, and pristine unwaxed Copper Lantern crafted the kit.
 
 ## Owner-linked kits
 
@@ -58,4 +67,4 @@ If you later craft a replacement, it is linked to you again and reconnects to th
 
 ## Recipe book
 
-Use the exact 3×3 pattern above. All six wool blocks must match. If the output does not appear, confirm both packs are active at version 1.3.1 and that the world is running Bedrock 26.40 or newer.
+Use the exact 3×3 pattern above. All six wool blocks must match. If the output does not appear, confirm both Portable Campsite packs are active and that the world is running Bedrock 26.40 or newer. For a Comfort hearth recipe, also confirm that both Andy's Comforting Campfires 0.1.10 or newer and the Comforting Campfires Bridge pack are active. Minecraft hides the bridge pack until Comforting Campfires is installed, which is what keeps hearth recipes out of the content log for everyone else.
